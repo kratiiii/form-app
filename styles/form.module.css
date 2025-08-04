@@ -1,0 +1,136 @@
+.formContainer {
+  width: 380px;
+  margin: 40px auto;
+  background: linear-gradient(135deg, #bb33bb 0%, #e071e0 100%);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(120, 23, 130, 0.2);
+  padding: 26px 26px 20px 26px;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.legend {
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 10px;
+  font-size: 1.25rem;
+}
+
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.label {
+  color: #fff;
+  margin-bottom: 6px;
+  display: block;
+  font-size: 0.97rem;
+  font-weight: 500;
+}
+
+.input,
+.select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  margin-top: 4px;
+  font-size: 1rem;
+  background-color: #ffffff;
+  color: #333;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box; /* This ensures padding is included in width calculation */
+}
+
+.input:focus,
+.select:focus {
+  outline: none;
+  border: 2px solid #fff;
+  background-color: #f9f9f9;
+}
+
+:global(input[type="radio"]),
+:global(input[type="checkbox"]) {
+  margin-right: 6px;
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+.radioLabel,
+.checkLabel {
+  color: #fff;
+  margin-right: 16px;
+  font-size: 0.98em;
+  display: inline-flex;
+  align-items: center;
+}
+
+.hobbyRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+/* ✅ Aligned Button Group */
+.btnRow,
+.buttonGroup {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+/* ✅ Unified Button Style */
+.btn {
+  padding: 10px 28px;
+  min-width: 140px;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  font-size: 1.05em;
+  transition: background 0.3s ease;
+  text-align: center;
+}
+
+/* ✅ Green Button Styles */
+.btnSave {
+  background: #1bb81b;
+}
+
+.btnSave:hover {
+  background: #159815;
+}
+
+/* ✅ Red Cancel Button */
+.btnCancel {
+  background: #d81e1e;
+}
+
+.btnCancel:hover {
+  background: #b21616;
+}
+
+/* Validation Error Styles */
+.inputError {
+  border: 2px solid #e74c3c !important;
+  background-color: #fdf2f2 !important;
+  box-sizing: border-box; /* Ensure consistent sizing */
+}
+
+.errorText {
+  color: #e74c3c;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+  display: block;
+  font-weight: 500;
+}
+
+/* Optional: Success state for valid inputs */
+.inputSuccess {
+  border: 2px solid #27ae60 !important;
+  background-color: #f8fff8 !important;
+  box-sizing: border-box; /* Ensure consistent sizing */
+}

@@ -1,0 +1,52 @@
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  text-align: center;
+  color: #333;
+}
+
+.btn {
+  background-color: #0070f3;
+  border: none;
+  color: white;
+  padding: 8px 15px;
+  margin: 0 5px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background-color: #0051a3;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.th, .td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+.thead {
+  background-color: #f4f4f4;
+  color: #555;
+}
+
+/* Add these for striped and hover rows */
+.stripedRow {
+  background-color: #f9f9f9;
+}
+.hoverRow:hover {
+  background-color: #e6f0ff;
+}
